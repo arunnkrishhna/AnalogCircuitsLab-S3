@@ -12,6 +12,9 @@ A collection of circuit simulations and diagrams completed during my **Semester 
 ### Clamper Circuits
 📂 **[Open Clamper Folder](./clamper)**
 
+### Amplifier Circuits
+📂 **[Open Amplifier Folder](./amplifiers)**
+
 ### Oscillators
 📂 **[Open Oscillators Folder](./Osc)**
 
