@@ -2,7 +2,7 @@
 
 A collection of circuit simulations and diagrams completed during my **Semester 3 Analog Circuits Lab**.
 
-##Fair Record:**[Open Fair Record](./Analog Record s3)**
+##Fair Record:**[Open Fair Record](./Analog%20Record%20s3)**
 ---
 
 ##Some Experiments & Simulations
